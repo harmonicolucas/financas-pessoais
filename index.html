@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Financas pessoais</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Financas pessoais</h1>
+    <p id="saldo"></p>
+    <form id="form">
+      <label>Tipo
+        <select name="tipo">
+          <option value="despesa">Despesa</option>
+          <option value="receita">Receita</option>
+        </select>
+      </label>
+      <label>Valor <input name="valor" type="number" min="0" step="0.01" required></label>
+      <label>Categoria <input name="categoria" required placeholder="Renda, comida, transporte"></label>
+      <label>Data <input name="data" type="date" required></label>
+      <label>Nota <input name="nota" placeholder="Opcional"></label>
+      <button type="submit">Registar</button>
+    </form>
+    <p id="message" role="status"></p>
+    <label>Mes <input id="mes" type="month"></label>
+    <ul id="lista"></ul>
+  </main>
+  <script src="logic.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
