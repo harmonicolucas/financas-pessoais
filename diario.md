@@ -9,3 +9,4 @@
 - 2025-02-11: Registar receita e despesa (11/02/2025).
 - 2025-02-14: Calcular o saldo (14/02/2025).
 - 2025-02-17: Filtrar os movimentos do mes (17/02/2025).
+- 2025-02-20: Recusar um valor negativo (20/02/2025).
