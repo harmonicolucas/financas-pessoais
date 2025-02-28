@@ -11,3 +11,4 @@
 - 2025-02-17: Filtrar os movimentos do mes (17/02/2025).
 - 2025-02-20: Recusar um valor negativo (20/02/2025).
 - 2025-02-23: Guardar os movimentos neste browser (23/02/2025).
+- 2025-02-28: Mostrar o periodo sem movimentos (28/02/2025).
