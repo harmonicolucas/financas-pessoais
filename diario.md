@@ -14,3 +14,4 @@
 - 2025-02-28: Mostrar o periodo sem movimentos (28/02/2025).
 - 2025-03-05: Agrupar por categoria (05/03/2025).
 - 2025-03-07: Rever o formato em meticais (07/03/2025).
+- 2025-03-07: Revisao do mesmo dia.
