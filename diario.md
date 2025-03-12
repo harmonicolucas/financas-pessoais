@@ -16,3 +16,4 @@
 - 2025-03-07: Rever o formato em meticais (07/03/2025).
 - 2025-03-07: Revisao do mesmo dia.
 - 2025-03-10: Registar receita e despesa (10/03/2025).
+- 2025-03-12: Calcular o saldo (12/03/2025).
