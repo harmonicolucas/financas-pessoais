@@ -19,3 +19,4 @@
 - 2025-03-12: Calcular o saldo (12/03/2025).
 - 2025-03-17: Filtrar os movimentos do mes (17/03/2025).
 - 2025-03-22: Recusar um valor negativo (22/03/2025).
+- 2025-03-28: Guardar os movimentos neste browser (28/03/2025).
