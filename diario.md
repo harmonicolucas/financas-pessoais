@@ -22,3 +22,4 @@
 - 2025-03-28: Guardar os movimentos neste browser (28/03/2025).
 - 2025-03-29: Mostrar o periodo sem movimentos (29/03/2025).
 - 2025-03-31: Agrupar por categoria (31/03/2025).
+- 2025-04-02: Rever o formato em meticais (02/04/2025).
