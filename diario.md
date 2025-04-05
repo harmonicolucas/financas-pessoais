@@ -24,3 +24,4 @@
 - 2025-03-31: Agrupar por categoria (31/03/2025).
 - 2025-04-02: Rever o formato em meticais (02/04/2025).
 - 2025-04-02: Revisao do mesmo dia.
+- 2025-04-05: Registar receita e despesa (05/04/2025).
