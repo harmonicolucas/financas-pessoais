@@ -32,3 +32,4 @@
 - 2025-04-22: Mostrar o periodo sem movimentos (22/04/2025).
 - 2025-04-27: Agrupar por categoria (27/04/2025).
 - 2025-04-30: Rever o formato em meticais (30/04/2025).
+- 2025-04-30: Revisao do mesmo dia.
