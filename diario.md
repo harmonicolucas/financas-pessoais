@@ -36,3 +36,4 @@
 - 2025-05-01: Registar receita e despesa (01/05/2025).
 - 2025-05-07: Calcular o saldo (07/05/2025).
 - 2025-05-08: Filtrar os movimentos do mes (08/05/2025).
+- 2025-05-13: Recusar um valor negativo (13/05/2025).
