@@ -39,3 +39,4 @@
 - 2025-05-13: Recusar um valor negativo (13/05/2025).
 - 2025-05-15: Guardar os movimentos neste browser (15/05/2025).
 - 2025-05-20: Mostrar o periodo sem movimentos (20/05/2025).
+- 2025-05-24: Agrupar por categoria (24/05/2025).
