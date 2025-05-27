@@ -41,3 +41,4 @@
 - 2025-05-20: Mostrar o periodo sem movimentos (20/05/2025).
 - 2025-05-24: Agrupar por categoria (24/05/2025).
 - 2025-05-27: Rever o formato em meticais (27/05/2025).
+- 2025-05-27: Revisao do mesmo dia.
