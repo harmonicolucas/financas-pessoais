@@ -48,3 +48,4 @@
 - 2025-06-06: Recusar um valor negativo (06/06/2025).
 - 2025-06-12: Guardar os movimentos neste browser (12/06/2025).
 - 2025-06-16: Mostrar o periodo sem movimentos (16/06/2025).
+- 2025-06-18: Agrupar por categoria (18/06/2025).
