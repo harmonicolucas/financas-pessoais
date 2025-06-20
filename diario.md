@@ -49,3 +49,4 @@
 - 2025-06-12: Guardar os movimentos neste browser (12/06/2025).
 - 2025-06-16: Mostrar o periodo sem movimentos (16/06/2025).
 - 2025-06-18: Agrupar por categoria (18/06/2025).
+- 2025-06-20: Rever o formato em meticais (20/06/2025).
