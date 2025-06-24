@@ -51,3 +51,4 @@
 - 2025-06-18: Agrupar por categoria (18/06/2025).
 - 2025-06-20: Rever o formato em meticais (20/06/2025).
 - 2025-06-20: Revisao do mesmo dia.
+- 2025-06-24: Registar receita e despesa (24/06/2025).
