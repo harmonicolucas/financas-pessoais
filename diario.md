@@ -52,3 +52,4 @@
 - 2025-06-20: Rever o formato em meticais (20/06/2025).
 - 2025-06-20: Revisao do mesmo dia.
 - 2025-06-24: Registar receita e despesa (24/06/2025).
+- 2025-07-02: Calcular o saldo (02/07/2025).
