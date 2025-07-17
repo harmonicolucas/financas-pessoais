@@ -56,3 +56,4 @@
 - 2025-07-06: Filtrar os movimentos do mes (06/07/2025).
 - 2025-07-14: Recusar um valor negativo (14/07/2025).
 - 2025-07-15: Guardar os movimentos neste browser (15/07/2025).
+- 2025-07-17: Mostrar o periodo sem movimentos (17/07/2025).
