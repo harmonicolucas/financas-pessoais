@@ -63,3 +63,4 @@
 - 2025-07-26: Registar receita e despesa (26/07/2025).
 - 2025-07-27: Calcular o saldo (27/07/2025).
 - 2025-07-31: Filtrar os movimentos do mes (31/07/2025).
+- 2025-08-02: Recusar um valor negativo (02/08/2025).
