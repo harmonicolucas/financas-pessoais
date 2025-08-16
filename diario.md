@@ -67,3 +67,4 @@
 - 2025-08-04: Guardar os movimentos neste browser (04/08/2025).
 - 2025-08-09: Mostrar o periodo sem movimentos (09/08/2025).
 - 2025-08-14: Agrupar por categoria (14/08/2025).
+- 2025-08-16: Rever o formato em meticais (16/08/2025).
