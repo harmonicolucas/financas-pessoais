@@ -75,3 +75,4 @@
 - 2025-08-29: Recusar um valor negativo (29/08/2025).
 - 2025-09-03: Guardar os movimentos neste browser (03/09/2025).
 - 2025-09-05: Mostrar o periodo sem movimentos (05/09/2025).
+- 2025-09-11: Agrupar por categoria (11/09/2025).
