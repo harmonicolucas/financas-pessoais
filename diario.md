@@ -81,3 +81,4 @@
 - 2025-09-19: Registar receita e despesa (19/09/2025).
 - 2025-09-22: Calcular o saldo (22/09/2025).
 - 2025-09-24: Filtrar os movimentos do mes (24/09/2025).
+- 2025-09-27: Recusar um valor negativo (27/09/2025).
