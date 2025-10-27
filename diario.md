@@ -89,3 +89,4 @@
 - 2025-10-13: Revisao do mesmo dia.
 - 2025-10-19: Registar receita e despesa (19/10/2025).
 - 2025-10-24: Calcular o saldo (24/10/2025).
+- 2025-10-27: Filtrar os movimentos do mes (27/10/2025).
