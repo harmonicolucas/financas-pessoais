@@ -92,3 +92,4 @@
 - 2025-10-27: Filtrar os movimentos do mes (27/10/2025).
 - 2025-10-31: Recusar um valor negativo (31/10/2025).
 - 2025-11-04: Guardar os movimentos neste browser (04/11/2025).
+- 2025-11-06: Mostrar o periodo sem movimentos (06/11/2025).
