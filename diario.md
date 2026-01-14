@@ -110,3 +110,4 @@
 - 2026-01-03: Filtrar os movimentos do mes (03/01/2026).
 - 2026-01-09: Recusar um valor negativo (09/01/2026).
 - 2026-01-13: Guardar os movimentos neste browser (13/01/2026).
+- 2026-01-14: Mostrar o periodo sem movimentos (14/01/2026).
