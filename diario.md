@@ -122,3 +122,4 @@
 - 2026-02-07: Mostrar o periodo sem movimentos (07/02/2026).
 - 2026-02-10: Agrupar por categoria (10/02/2026).
 - 2026-02-14: Rever o formato em meticais (14/02/2026).
+- 2026-02-14: Revisao do mesmo dia.
