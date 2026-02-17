@@ -123,3 +123,4 @@
 - 2026-02-10: Agrupar por categoria (10/02/2026).
 - 2026-02-14: Rever o formato em meticais (14/02/2026).
 - 2026-02-14: Revisao do mesmo dia.
+- 2026-02-17: Registar receita e despesa (17/02/2026).
