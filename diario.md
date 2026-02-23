@@ -125,3 +125,4 @@
 - 2026-02-14: Revisao do mesmo dia.
 - 2026-02-17: Registar receita e despesa (17/02/2026).
 - 2026-02-19: Calcular o saldo (19/02/2026).
+- 2026-02-23: Filtrar os movimentos do mes (23/02/2026).
