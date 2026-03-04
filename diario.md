@@ -127,3 +127,4 @@
 - 2026-02-19: Calcular o saldo (19/02/2026).
 - 2026-02-23: Filtrar os movimentos do mes (23/02/2026).
 - 2026-02-25: Recusar um valor negativo (25/02/2026).
+- 2026-03-04: Guardar os movimentos neste browser (04/03/2026).
