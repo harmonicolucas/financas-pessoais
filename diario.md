@@ -131,3 +131,4 @@
 - 2026-03-06: Mostrar o periodo sem movimentos (06/03/2026).
 - 2026-03-09: Agrupar por categoria (09/03/2026).
 - 2026-03-12: Rever o formato em meticais (12/03/2026).
+- 2026-03-12: Revisao do mesmo dia.
