@@ -133,3 +133,4 @@
 - 2026-03-12: Rever o formato em meticais (12/03/2026).
 - 2026-03-12: Revisao do mesmo dia.
 - 2026-03-20: Registar receita e despesa (20/03/2026).
+- 2026-03-22: Calcular o saldo (22/03/2026).
