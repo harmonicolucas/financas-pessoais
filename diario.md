@@ -140,3 +140,4 @@
 - 2026-04-05: Mostrar o periodo sem movimentos (05/04/2026).
 - 2026-04-07: Agrupar por categoria (07/04/2026).
 - 2026-04-09: Rever o formato em meticais (09/04/2026).
+- 2026-04-09: Revisao do mesmo dia.
