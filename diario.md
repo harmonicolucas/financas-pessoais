@@ -144,3 +144,4 @@
 - 2026-04-10: Registar receita e despesa (10/04/2026).
 - 2026-04-14: Calcular o saldo (14/04/2026).
 - 2026-04-15: Filtrar os movimentos do mes (15/04/2026).
+- 2026-04-19: Recusar um valor negativo (19/04/2026).
