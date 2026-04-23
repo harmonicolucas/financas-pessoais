@@ -146,3 +146,4 @@
 - 2026-04-15: Filtrar os movimentos do mes (15/04/2026).
 - 2026-04-19: Recusar um valor negativo (19/04/2026).
 - 2026-04-21: Guardar os movimentos neste browser (21/04/2026).
+- 2026-04-23: Mostrar o periodo sem movimentos (23/04/2026).
