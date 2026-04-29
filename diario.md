@@ -148,3 +148,4 @@
 - 2026-04-21: Guardar os movimentos neste browser (21/04/2026).
 - 2026-04-23: Mostrar o periodo sem movimentos (23/04/2026).
 - 2026-04-25: Agrupar por categoria (25/04/2026).
+- 2026-04-29: Rever o formato em meticais (29/04/2026).
