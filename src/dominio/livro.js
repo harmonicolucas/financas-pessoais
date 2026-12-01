@@ -13,19 +13,9 @@ function createBook(movimentos) {
 }
 
 function addMov(book, mov) {
-  if (mov.tipo !== "receita" && mov.tipo !== "despesa") {
-    return { ok: false, error: "Tipo invalido." };
-  }
-  if (!(Number(mov.valor) > 0)) return { ok: false, error: "O valor tem de ser positivo." };
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(mov.data || "")) return { ok: false, error: "Data invalida." };
-  if (!String(mov.categoria || "").trim()) return { ok: false, error: "Falta a categoria." };
-  book.movs.push({
-    tipo: mov.tipo,
-    valor: Math.round(Number(mov.valor) * 100) / 100,
-    categoria: String(mov.categoria).trim(),
-    data: mov.data,
-    nota: String(mov.nota || "").trim()
-  });
+  var checked = globalThis.validarMovimento(mov);
+  if (!checked.ok) return checked;
+  book.movs.push(checked.movimento);
   return { ok: true };
 }
 
@@ -56,13 +46,29 @@ function porCategoria(book) {
   return mapa;
 }
 
-function meticais(value) {
-  var negative = value < 0;
-  var fixed = (Math.round(Math.abs(value) * 100) / 100).toFixed(2);
-  var parts = fixed.split(".");
-  var whole = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, " ");
-  return (negative ? "-" : "") + whole + "," + parts[1] + " MT";
+function resumoMes(book, ym) {
+  var linhas = doMes(book, ym);
+  var receita = 0;
+  var despesa = 0;
+  for (var i = 0; i < linhas.length; i++) {
+    if (linhas[i].tipo === "receita") receita += linhas[i].valor;
+    else despesa += linhas[i].valor;
+  }
+  return {
+    mes: ym,
+    receita: Math.round(receita * 100) / 100,
+    despesa: Math.round(despesa * 100) / 100,
+    saldo: Math.round((receita - despesa) * 100) / 100,
+    movimentos: linhas.length
+  };
 }
+
+globalThis.createBook = createBook;
+globalThis.addMov = addMov;
+globalThis.saldo = saldo;
+globalThis.doMes = doMes;
+globalThis.porCategoria = porCategoria;
+globalThis.resumoMes = resumoMes;
 
 if (typeof module !== "undefined") {
   module.exports = {
@@ -71,6 +77,6 @@ if (typeof module !== "undefined") {
     saldo: saldo,
     doMes: doMes,
     porCategoria: porCategoria,
-    meticais: meticais
+    resumoMes: resumoMes
   };
 }

@@ -10,6 +10,7 @@
   <main>
     <h1>Financas pessoais</h1>
     <p id="saldo"></p>
+    <p id="mes-resumo"></p>
     <form id="form">
       <label>Tipo
         <select name="tipo">
@@ -27,7 +28,9 @@
     <label>Mes <input id="mes" type="month"></label>
     <ul id="lista"></ul>
   </main>
-  <script src="logic.js"></script>
+  <script src="../src/dominio/dinheiro.js"></script>
+  <script src="../src/dominio/movimento.js"></script>
+  <script src="../src/dominio/livro.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

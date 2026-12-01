@@ -15,6 +15,10 @@ function persist() {
 function render() {
   var ym = document.getElementById("mes").value;
   document.getElementById("saldo").textContent = "Saldo: " + meticais(saldo(book));
+  var resumo = ym ? resumoMes(book, ym) : null;
+  document.getElementById("mes-resumo").textContent = resumo
+    ? "No mes: " + meticais(resumo.receita) + " de receita e " + meticais(resumo.despesa) + " de despesa."
+    : "";
   var lista = document.getElementById("lista");
   lista.textContent = "";
   var linhas = ym ? doMes(book, ym) : book.movs.slice();

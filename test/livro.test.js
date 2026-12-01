@@ -1,4 +1,6 @@
-var lib = require("./logic.js");
+require("../src/dominio/dinheiro.js");
+require("../src/dominio/movimento.js");
+var lib = require("../src/dominio/livro.js");
 
 function assert(cond, message) {
   if (!cond) {
@@ -14,6 +16,8 @@ assert(lib.addMov(book, { tipo: "despesa", valor: -5, categoria: "Renda", data: 
 assert(lib.saldo(book) === 12500, "balance " + lib.saldo(book));
 assert(lib.doMes(book, "2025-03").length === 2, "month");
 assert(lib.doMes(book, "2025-04").length === 0, "other month");
-assert(lib.meticais(-12500) === "-12 500,00 MT", "money");
+assert(globalThis.meticais(-12500) === "-12 500,00 MT", "money");
+var resumo = lib.resumoMes(book, "2025-03");
+assert(resumo.receita === 15000 && resumo.despesa === 2500 && resumo.saldo === 12500, "resumo");
 
 if (!process.exitCode) console.log("financas ok");

@@ -10,11 +10,7 @@ body {
 main { width: min(640px, calc(100% - 32px)); margin: 24px auto 48px; }
 h1 { margin: 0 0 8px; }
 #saldo { font-size: 1.4rem; }
-form, li {
-  background: #fffcf8;
-  border: 1px solid #e4ddd2;
-  border-radius: 8px;
-}
+form, li { background: #fffcf8; border: 1px solid #e4ddd2; border-radius: 8px; }
 form { display: grid; gap: 10px; padding: 16px; }
 label { display: grid; gap: 4px; }
 input, select, button { font: inherit; border-radius: 8px; border: 1px solid #cfc6ba; padding: 8px; }
